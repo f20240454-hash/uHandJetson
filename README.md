@@ -30,13 +30,12 @@ A 5-finger robotic hand with a wrist servo, driven by a Jetson Orin Nano through
 
 ## Setup
 
-```bash
-sudo apt install i2c-tools python3-venv
-sudo i2cdetect -y -r 7            # should show 40
-python3 -m venv mirror-env
-source mirror-env/bin/activate
+cd ~
+git clone https://github.com/f20240454-hash/uHandJetson.git
+cd uHandJetson
+source ~/mirror-env/bin/activate
 pip install -r requirements.txt
-```
+sed -i 's/^from smbus import SMBus/from smbus2 import SMBus/' *.py
 
 ## Scripts, in order of use
 
