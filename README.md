@@ -30,12 +30,12 @@ A 5-finger robotic hand with a wrist servo, driven by a Jetson Orin Nano through
 
 ## Setup
 
-cd ~
-git clone https://github.com/f20240454-hash/uHandJetson.git
-cd uHandJetson
-source ~/mirror-env/bin/activate
-pip install -r requirements.txt
-sed -i 's/^from smbus import SMBus/from smbus2 import SMBus/' *.py
+cd ~ |
+git clone https://github.com/f20240454-hash/uHandJetson.git |
+cd uHandJetson |
+source ~/mirror-env/bin/activate |
+pip install -r requirements.txt |
+sed -i 's/^from smbus import SMBus/from smbus2 import SMBus/' *.py |
 
 ## Scripts, in order of use
 
